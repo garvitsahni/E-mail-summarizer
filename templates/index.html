@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Email AI Analyzer</title>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Email AI Analyzer</h1>
+    <p class="subtitle">Classify • Summarize • Extract keywords • Download report</p>
+  </header>
+
+  <main class="main-grid">
+    <section class="left-card">
+      <label>Subject</label>
+      <input id="subject" placeholder="Enter subject" />
+
+      <label>Body</label>
+      <textarea id="body" rows="10" placeholder="Paste the email body here..."></textarea>
+
+      <div class="actions">
+        <button id="analyzeBtn">Analyze Email</button>
+        <button id="clearBtn" class="muted">Clear</button>
+      </div>
+    </section>
+
+    <section class="right-card" id="outputCard" style="display:none;">
+      <div class="result-row">
+        <div><strong>Predicted</strong></div>
+        <div id="labelBadge" class="badge">—</div>
+      </div>
+      <div class="result-row small">
+        <div><strong>Confidence</strong></div>
+        <div id="confidence">—</div>
+      </div>
+
+      <div class="result-row">
+        <div><strong>Summary</strong></div>
+        <p id="summary"></p>
+      </div>
+
+      <div class="result-row">
+        <div><strong>Highlighted Email</strong></div>
+        <div id="highlighted" class="highlight-box"></div>
+      </div>
+
+      <div class="result-row">
+        <div><strong>Keywords</strong></div>
+        <div id="keywords" class="kw-row"></div>
+      </div>
+
+      <div class="result-row actions">
+        <button id="downloadBtn">Download PDF Report</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Email Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="result-card">
+  <h2>📨 Email Analysis Result</h2>
+  <p><strong>Subject:</strong> {{ subject }}</p>
+  <p><strong>Predicted Category:</strong> {{ category }}</p>
+  <p><strong>Summary:</strong> {{ summary }}</p>
+  <details>
+    <summary><strong>Full Email</strong></summary>
+    <p>{{ body }}</p>
+  </details>
+  <br>
+  <a href="/">🔙 Analyze Another Email</a>
+</div>
+</body>
+</html>
